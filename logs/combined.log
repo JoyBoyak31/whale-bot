@@ -1,0 +1,256 @@
+{"level":"info","message":"🚀⚡💰 OPTIMIZED MODE WITH VALIDATION ACTIVATED!","service":"whale-scraper","timestamp":"2025-09-18T10:56:23.973Z"}
+{"level":"info","message":"🚀⚡ Optimized SOL price service started - updating every 2 minutes","service":"whale-scraper","timestamp":"2025-09-18T10:56:23.984Z"}
+{"level":"info","message":"🚀⚡ Telegram config loaded - Enabled: true","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.088Z"}
+{"level":"info","message":"🚀⚡ Optimized Telegram Bot initialized with ENHANCED rug check validation","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.089Z"}
+{"level":"info","message":"🚀⚡ Testing Optimized Telegram connection...","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.091Z"}
+{"level":"info","message":"🚀📊 Optimized Market Data Service initialized","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.097Z"}
+{"level":"info","message":"🚀📡 Optimized RPC Service initialized","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.098Z"}
+{"level":"info","message":"🚀⚡ Optimized Whale Monitor initialized with validation system!","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.099Z"}
+{"level":"info","message":"🚀⚡💰 Starting OPTIMIZED Whale Monitor with Enhanced Rug Check...","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.100Z"}
+{"level":"info","message":"🚀⚡💰 Starting OPTIMIZED WHALE MONITOR WITH VALIDATION...","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.102Z"}
+{"level":"info","message":"🚀⚡🐋 OPTIMIZED: Loaded 410 wallets with validation","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.105Z"}
+{"level":"info","message":"🚀⚡💰 OPTIMIZED: Monitoring 410 wallets with validation","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.111Z"}
+{"level":"info","message":"💰 SOL Price: $200.00","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.111Z"}
+{"level":"info","message":"🚀💰 SOL Price updated: $246.24 (CoinGecko)","service":"whale-scraper","timestamp":"2025-09-18T10:56:24.894Z"}
+{"level":"error","message":"❌ Telegram connection failed - continuing without alerts","service":"whale-scraper","timestamp":"2025-09-18T10:56:29.131Z"}
+{"level":"info","message":"🚀⚡ Starting immediate optimized detection with validation...","service":"whale-scraper","timestamp":"2025-09-18T10:56:29.466Z"}
+{"level":"info","message":"🚀⚡💰 OPTIMIZED WITH VALIDATION: Checking 410 wallets with SOL: 246.24","service":"whale-scraper","timestamp":"2025-09-18T10:56:29.468Z"}
+{"level":"info","message":"🚀⚡ [1/410] OPTIMIZED: Wallet #1","service":"whale-scraper","timestamp":"2025-09-18T10:56:29.469Z"}
+{"level":"warn","message":"❌🚀 Optimized get signatures failed for BCnqsPEt","service":"whale-scraper","timestamp":"2025-09-18T10:56:31.486Z"}
+{"level":"info","message":"🚀⏱️ Waiting 5 seconds before next wallet...","service":"whale-scraper","timestamp":"2025-09-18T10:56:31.488Z"}
+{"level":"info","message":"🚀⚡ [2/410] OPTIMIZED: Wallet #2","service":"whale-scraper","timestamp":"2025-09-18T10:56:36.515Z"}
+{"level":"warn","message":"❌🚀 Optimized get signatures failed for j1oxqtEH","service":"whale-scraper","timestamp":"2025-09-18T10:56:38.524Z"}
+{"level":"info","message":"🚀⏱️ Waiting 5 seconds before next wallet...","service":"whale-scraper","timestamp":"2025-09-18T10:56:38.525Z"}
+{"level":"info","message":"🛑🚀💰 Stopping optimized monitor with enhanced rug check...","service":"whale-scraper","timestamp":"2025-09-18T10:56:40.098Z"}
+{"level":"info","message":"Starting optimized whale monitoring server...","service":"whale-scraper","timestamp":"2025-09-18T11:19:47.502Z"}
+{"level":"info","message":"🚀 OPTIMIZED Whale Monitor initialized","service":"whale-scraper","timestamp":"2025-09-18T11:19:47.507Z"}
+{"level":"info","message":"✅ Loaded 410 whale wallets","service":"whale-scraper","timestamp":"2025-09-18T11:19:47.511Z"}
+{"level":"info","message":"Server running on port 3000","service":"whale-scraper","timestamp":"2025-09-18T11:19:47.517Z"}
+{"level":"info","message":"🚀 OPTIMIZED monitoring started: 410 wallets, 180s intervals","service":"whale-scraper","timestamp":"2025-09-18T11:19:47.519Z"}
+{"level":"info","message":"🔍 Checking 410 wallets...","service":"whale-scraper","timestamp":"2025-09-18T11:19:47.520Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:19:48.176Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:19:58.405Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:25.316Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:26.023Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:36.252Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:36.785Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:37.389Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:47.614Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:48.144Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:48.732Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:58.962Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:22:59.508Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:00.117Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:10.345Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:10.833Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:11.409Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:21.642Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:22.136Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:22.716Z"}
+{"level":"info","message":"Shutting down...","service":"whale-scraper","timestamp":"2025-09-18T11:23:29.959Z"}
+{"level":"info","message":"Starting optimized whale monitoring server...","service":"whale-scraper","timestamp":"2025-09-18T11:23:36.349Z"}
+{"level":"info","message":"🚀 OPTIMIZED Whale Monitor initialized","service":"whale-scraper","timestamp":"2025-09-18T11:23:36.353Z"}
+{"level":"info","message":"✅ Loaded 410 whale wallets","service":"whale-scraper","timestamp":"2025-09-18T11:23:36.356Z"}
+{"level":"info","message":"Server running on port 3000","service":"whale-scraper","timestamp":"2025-09-18T11:23:36.363Z"}
+{"level":"info","message":"🚀 OPTIMIZED monitoring started: 410 wallets, 180s intervals","service":"whale-scraper","timestamp":"2025-09-18T11:23:36.365Z"}
+{"level":"info","message":"🔍 Checking 410 wallets...","service":"whale-scraper","timestamp":"2025-09-18T11:23:36.368Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:36.862Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:47.098Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:47.646Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:48.230Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:58.448Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:58.952Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:23:59.594Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:09.831Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:10.372Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:10.841Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:21.065Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:21.539Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:22.047Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:32.269Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:32.755Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:33.274Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:43.517Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:44.016Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:44.513Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:54.736Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:55.229Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:24:55.707Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:25:05.926Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:25:06.516Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:25:07.005Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:25:17.238Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:25:17.775Z"}
+{"level":"info","message":"Shutting down...","service":"whale-scraper","timestamp":"2025-09-18T11:25:18.007Z"}
+{"level":"info","message":"Starting optimized whale monitoring server...","service":"whale-scraper","timestamp":"2025-09-18T11:25:44.146Z"}
+{"level":"info","message":"🚀 OPTIMIZED Whale Monitor initialized","service":"whale-scraper","timestamp":"2025-09-18T11:25:44.150Z"}
+{"level":"info","message":"✅ Loaded 410 whale wallets","service":"whale-scraper","timestamp":"2025-09-18T11:25:44.153Z"}
+{"level":"info","message":"Server running on port 3000","service":"whale-scraper","timestamp":"2025-09-18T11:25:44.159Z"}
+{"level":"info","message":"🚀 OPTIMIZED monitoring started: 410 wallets, 180s intervals","service":"whale-scraper","timestamp":"2025-09-18T11:25:44.161Z"}
+{"level":"info","message":"🔍 Checking 410 wallets...","service":"whale-scraper","timestamp":"2025-09-18T11:25:44.162Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:25:44.834Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:25:55.067Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:25:55.589Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:25:56.153Z"}
+{"level":"info","message":"Shutting down...","service":"whale-scraper","timestamp":"2025-09-18T11:26:01.957Z"}
+{"level":"info","message":"Starting optimized whale monitoring server...","service":"whale-scraper","timestamp":"2025-09-18T11:50:07.909Z"}
+{"level":"info","message":"🚀 OPTIMIZED Whale Monitor initialized","service":"whale-scraper","timestamp":"2025-09-18T11:50:07.917Z"}
+{"level":"info","message":"✅ Loaded 410 whale wallets","service":"whale-scraper","timestamp":"2025-09-18T11:50:07.921Z"}
+{"level":"info","message":"Server running on port 3000","service":"whale-scraper","timestamp":"2025-09-18T11:50:07.933Z"}
+{"level":"info","message":"🚀 OPTIMIZED monitoring started: 410 wallets, 180s intervals","service":"whale-scraper","timestamp":"2025-09-18T11:50:07.939Z"}
+{"level":"info","message":"🔍 Checking 410 wallets...","service":"whale-scraper","timestamp":"2025-09-18T11:50:07.946Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:08.437Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:18.660Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:19.199Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:19.694Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:29.924Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:30.441Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:30.950Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:41.168Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:41.787Z"}
+{"level":"warn","message":"RPC batch failed for https://api.mainnet-beta.solana.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:50:42.352Z"}
+{"level":"info","message":"Shutting down...","service":"whale-scraper","timestamp":"2025-09-18T11:50:48.290Z"}
+{"level":"info","message":"Starting optimized whale monitoring server...","service":"whale-scraper","timestamp":"2025-09-18T11:58:41.524Z"}
+{"level":"info","message":"🚀 OPTIMIZED Whale Monitor initialized","service":"whale-scraper","timestamp":"2025-09-18T11:58:41.529Z"}
+{"level":"info","message":"✅ Loaded 410 whale wallets","service":"whale-scraper","timestamp":"2025-09-18T11:58:41.531Z"}
+{"level":"info","message":"Server running on port 3000","service":"whale-scraper","timestamp":"2025-09-18T11:58:41.537Z"}
+{"level":"info","message":"🚀 OPTIMIZED monitoring started: 410 wallets, 180s intervals","service":"whale-scraper","timestamp":"2025-09-18T11:58:41.540Z"}
+{"level":"info","message":"🔍 Checking 410 wallets...","service":"whale-scraper","timestamp":"2025-09-18T11:58:41.541Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:59:42.189Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:59:42.741Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:59:55.878Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T11:59:56.567Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:00:35.227Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:24.389Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:24.882Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:53.102Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:53.318Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:53.538Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:53.757Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:53.975Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:54.188Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:54.401Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:54.622Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:54.835Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:55.053Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:55.273Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:55.488Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:55.709Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:55.926Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:56.139Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:56.351Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:56.566Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:56.780Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:56.998Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:57.206Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:57.417Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:57.629Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:57.846Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:58.066Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:58.282Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:58.499Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:58.717Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:01:58.928Z"}
+{"level":"info","message":"✅ Batch processing complete, waiting 180s...","service":"whale-scraper","timestamp":"2025-09-18T12:01:59.141Z"}
+{"level":"info","message":"Shutting down...","service":"whale-scraper","timestamp":"2025-09-18T12:02:05.460Z"}
+{"level":"info","message":"Starting optimized whale monitoring server...","service":"whale-scraper","timestamp":"2025-09-18T12:02:08.834Z"}
+{"level":"info","message":"🚀 OPTIMIZED Whale Monitor initialized","service":"whale-scraper","timestamp":"2025-09-18T12:02:08.839Z"}
+{"level":"info","message":"✅ Loaded 410 whale wallets","service":"whale-scraper","timestamp":"2025-09-18T12:02:08.841Z"}
+{"level":"info","message":"Server running on port 3000","service":"whale-scraper","timestamp":"2025-09-18T12:02:08.847Z"}
+{"level":"info","message":"🚀 OPTIMIZED monitoring started: 410 wallets, 180s intervals","service":"whale-scraper","timestamp":"2025-09-18T12:02:08.850Z"}
+{"level":"info","message":"🔍 Checking 410 wallets...","service":"whale-scraper","timestamp":"2025-09-18T12:02:08.851Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:08.945Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:09.157Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:09.368Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:09.586Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:09.814Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:10.032Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:10.242Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:10.462Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:10.689Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:10.914Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:11.125Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:11.333Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:11.555Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:11.771Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:11.990Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:12.210Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:12.427Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:12.636Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:12.850Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:13.071Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:13.286Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:13.506Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:13.727Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:13.943Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:14.150Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:14.365Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:14.586Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:14.805Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:15.021Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:15.242Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:15.458Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:15.681Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:15.898Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:16.118Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:16.333Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:16.553Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:16.771Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:16.984Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:17.193Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:17.413Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:02:17.634Z"}
+{"level":"info","message":"✅ Batch processing complete, waiting 180s...","service":"whale-scraper","timestamp":"2025-09-18T12:02:17.845Z"}
+{"level":"info","message":"🔍 Checking 410 wallets...","service":"whale-scraper","timestamp":"2025-09-18T12:05:17.854Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:17.869Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:18.085Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:18.303Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:18.522Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:18.729Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:18.945Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:19.162Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:19.381Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:19.601Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:19.818Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:20.030Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:20.243Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:20.459Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:20.682Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:20.897Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:21.116Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:21.334Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:21.545Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:21.755Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:21.962Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:22.179Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:22.398Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:22.616Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:22.834Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:23.044Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:23.256Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:23.473Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:23.693Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:23.914Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:24.132Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:24.349Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:24.569Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:24.788Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:25.008Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:25.226Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:25.443Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:25.662Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:25.883Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:26.102Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:26.318Z"}
+{"level":"warn","message":"RPC batch failed for https://burned-palpable-glade.solana-mainnet.quiknode.pro/0c1eb1f7b44f81eae2d75b4b1c9c6aabc29f483f/, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:05:26.541Z"}
+{"level":"info","message":"✅ Batch processing complete, waiting 180s...","service":"whale-scraper","timestamp":"2025-09-18T12:05:26.751Z"}
+{"level":"info","message":"Shutting down...","service":"whale-scraper","timestamp":"2025-09-18T12:08:01.080Z"}
+{"level":"info","message":"Starting optimized whale monitoring server...","service":"whale-scraper","timestamp":"2025-09-18T12:14:44.471Z"}
+{"level":"info","message":"🚀 OPTIMIZED Whale Monitor initialized","service":"whale-scraper","timestamp":"2025-09-18T12:14:44.476Z"}
+{"level":"info","message":"✅ Loaded 410 whale wallets","service":"whale-scraper","timestamp":"2025-09-18T12:14:44.480Z"}
+{"level":"info","message":"Server running on port 3000","service":"whale-scraper","timestamp":"2025-09-18T12:14:44.486Z"}
+{"level":"info","message":"🚀 OPTIMIZED monitoring started: 410 wallets, 180s intervals","service":"whale-scraper","timestamp":"2025-09-18T12:14:44.488Z"}
+{"level":"info","message":"🔍 Checking 410 wallets...","service":"whale-scraper","timestamp":"2025-09-18T12:14:44.492Z"}
+{"level":"warn","message":"RPC batch failed for https://solana-api.projectserum.com, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:15:42.481Z"}
+{"level":"warn","message":"RPC batch failed for https://rpc.ankr.com/solana, trying next...","service":"whale-scraper","timestamp":"2025-09-18T12:15:43.006Z"}
+{"level":"info","message":"Shutting down...","service":"whale-scraper","timestamp":"2025-09-18T12:16:45.795Z"}

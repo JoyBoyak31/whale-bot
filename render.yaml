@@ -1,0 +1,20 @@
+services:
+  - type: worker
+    name: solana-whale-bot
+    runtime: node
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm run monitor-no-db
+    envVars:
+      - key: NODE_ENV
+        value: "production"
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: MIN_PURCHASE_USD
+        value: "50"
+      - key: CHECK_INTERVAL_SECONDS
+        value: "10"
+      - key: ENABLE_SOCIAL_ANALYSIS
+        value: "true"
