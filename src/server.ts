@@ -8,7 +8,7 @@ import { logger } from './utils/logger';
 import { startOptimizedMonitoring } from './monitor-no-db';
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 'https://whale-bot-5m2d.onrender.com';
 
 // Middleware
 app.use(helmet());
